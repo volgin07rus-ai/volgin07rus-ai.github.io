@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nook · кейс · Дмитрий Волгин</title>
+<meta name="description" content="Nook, менеджер задач для Windows и Android. Как делал, что внутри и сколько времени ушло">
+<link rel="icon" href="/favicon.png">
+<link rel="preload" href="/fonts/gravity.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/cases/case.css">
+<meta property="og:title" content="Nook · кейс">
+<meta property="og:image" content="https://volgin.site/cases/nook/nook-tasks.webp">
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <a href="/" aria-label="На главную"><img src="/logo.webp" alt="Волгин"></a>
+  <a class="back" href="/#work">Все работы</a>
+</div></div>
+
+<header class="hero">
+  <div class="grid-lines"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <span class="label">Кейс · приложение · 2026</span>
+    <h1 class="monument">Nook</h1>
+    <p class="lead">Задачи, блокнот, календарь и питание в одном приложении <em>на компьютере и телефоне</em></p>
+    <div class="tags"><span class="tag">Windows</span><span class="tag">Android</span><span class="tag">Свой продукт</span><span class="tag">Открытый код</span></div>
+    <div class="stats">
+      <div><span class="v">3</span><span class="u">мес.</span><div class="l">от идеи до 0.5</div></div>
+      <div><span class="v">6</span><span class="u">разделов</span><div class="l">в одном окне</div></div>
+      <div><span class="v">4</span><span class="u">виджета</span><div class="l">на главный экран Android</div></div>
+      <div><span class="v">0</span><span class="u">серверов</span><div class="l">данные живут у владельца</div></div>
+    </div>
+    <div class="shot-hero rv"><img src="nook-tasks.webp" alt="Nook на Windows, раздел задач" width="1800" height="1125"></div>
+  </div>
+</header>
+
+<section class="sec">
+  <div class="grid-lines"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <span class="label">Задача</span>
+    <h2 class="h2 rv">Всё в одном <em>месте</em></h2>
+    <div class="split">
+      <p class="big rv">Задачи жили в одном приложении, заметки в другом, фильмы в третьем, калории в четвёртом. На телефоне одно, на компьютере другое</p>
+      <div class="prose rv">
+        <p>Сделал приложение для себя. Одно окно, где лежит всё, что нужно на день, и которое одинаково работает на компьютере и телефоне.</p>
+        <p>Условия поставил жёсткие. Без аккаунтов и чужих серверов, работает без интернета, открывается мгновенно. Потом выложил его в открытый доступ, чтобы им могли пользоваться другие.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--dark">
+  <div class="grid-lines"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <span class="label">Что внутри</span>
+    <h2 class="h2 rv">Шесть разделов</h2>
+    <ul class="list">
+      <li class="rv"><span class="num">01</span><div><b>Задачи</b><span>Подзадачи, приоритет, повторы, напоминания. Срок можно написать прямо в тексте, «завтра» или «12.08». Идеи и записи по проектам лежат рядом</span></div></li>
+      <li class="rv"><span class="num">02</span><div><b>Блокнот</b><span>Форматирование, чек-листы, фото. Панель над клавиатурой как в Samsung Notes, интервалы и размер текста под себя</span></div></li>
+      <li class="rv"><span class="num">03</span><div><b>Календарь</b><span>Месяц с цветными точками категорий и день по часам. Задача со временем сама встаёт в расписание</span></div></li>
+      <li class="rv"><span class="num">04</span><div><b>Питание</b><span>Калории и БЖУ за день, вес с графиком. Еду можно записать текстом или сфотографировать, ИИ посчитает сам</span></div></li>
+      <li class="rv"><span class="num">05</span><div><b>Фильмы</b><span>Список на вечер с оценкой от 0 до 10. Оценку и ссылку на фильм ИИ находит сам</span></div></li>
+      <li class="rv"><span class="num">06</span><div><b>Сказать ИИ</b><span>Надиктовал фразу, и она разложилась по разделам. ИИ подключается на свой ключ и умеет править уже записанное, есть отмена</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="grid-lines"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <span class="label">Экраны</span>
+    <h2 class="h2 rv">Компьютер</h2>
+    <div class="gallery gallery--2">
+      <figure class="fig rv"><a href="nook-calendar.webp"><img src="nook-calendar.webp" alt="Календарь" loading="lazy" width="1800" height="1125"></a><figcaption><b>Календарь</b>Месяц слева, день по часам справа</figcaption></figure>
+      <figure class="fig rv"><a href="nook-notes.webp"><img src="nook-notes.webp" alt="Блокнот" loading="lazy" width="1800" height="1125"></a><figcaption><b>Блокнот</b>Записки папками, редактор с панелью внизу</figcaption></figure>
+      <figure class="fig rv"><a href="nook-food.webp"><img src="nook-food.webp" alt="Питание" loading="lazy" width="1800" height="1125"></a><figcaption><b>Питание</b>Цель на день, съеденное и вес</figcaption></figure>
+      <figure class="fig rv"><a href="nook-films.webp"><img src="nook-films.webp" alt="Фильмы" loading="lazy" width="1800" height="1125"></a><figcaption><b>Фильмы</b>Список на вечер с оценками</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec--dark">
+  <div class="grid-lines"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <span class="label">Телефон</span>
+    <h2 class="h2 rv">Тот же Nook в кармане</h2>
+    <p class="intro rv">Один код на обе платформы. На телефоне своя раскладка, нижнее меню с шариком, который перелетает к разделу, и виджеты на главный экран</p>
+    <div class="phones">
+      <figure class="fig rv"><a href="nook-m-tasks.webp"><img src="nook-m-tasks.webp" alt="Задачи на телефоне" loading="lazy" width="780" height="1688"></a><figcaption><b>Задачи</b></figcaption></figure>
+      <figure class="fig rv"><a href="nook-m-food.webp"><img src="nook-m-food.webp" alt="Питание на телефоне" loading="lazy" width="780" height="1688"></a><figcaption><b>Питание</b></figcaption></figure>
+      <figure class="fig rv"><a href="nook-m-notes.webp"><img src="nook-m-notes.webp" alt="Блокнот на телефоне" loading="lazy" width="780" height="1688"></a><figcaption><b>Блокнот</b></figcaption></figure>
+      <figure class="fig rv"><a href="nook-m-films.webp"><img src="nook-m-films.webp" alt="Фильмы на телефоне" loading="lazy" width="780" height="1688"></a><figcaption><b>Фильмы</b></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="grid-lines"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <span class="label">Как сделано</span>
+    <h2 class="h2 rv">Под капотом</h2>
+    <div class="split">
+      <p class="big rv">Веб-интерфейс внутри нативной оболочки. На Windows и Android один и тот же код, а то, что умеет только система, написано отдельно</p>
+      <div class="prose rv">
+        <p>Интерфейс на React и TypeScript. Оболочка на Tauri, это Rust, поэтому установщик весит несколько мегабайт, а не сотню, как у приложений на Electron. Виджеты, будильники и распознавание речи на Android написаны на Kotlin.</p>
+        <p>Все данные лежат в одном файле на устройстве. Синхронизация идёт через личный закрытый репозиторий владельца на GitHub, своего сервера нет. Ключ к ИИ хранится отдельно и никуда не уходит.</p>
+      </div>
+    </div>
+    <div class="chips rv"><span class="chip">React 19</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">Tailwind 4</span><span class="chip">Tauri 2 · Rust</span><span class="chip">Kotlin</span><span class="chip">GitHub API</span><span class="chip">Claude API</span></div>
+  </div>
+</section>
+
+<section class="sec sec--dark">
+  <div class="grid-lines"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <span class="label">Сложные места</span>
+    <h2 class="h2 rv">Что пришлось <em>решать</em></h2>
+    <div class="cards">
+      <div class="card rv"><span class="mono">01 · Напоминания</span><b>Android усыплял таймеры</b><p>Фоновый поток замораживался, и напоминание приходило с опозданием или не приходило вовсе. Перевёл их на системный будильник AlarmManager, и они стали приходить вовремя</p></div>
+      <div class="card rv"><span class="mono">02 · Синхронизация</span><b>Удалённое воскресало</b><p>Удаление на телефоне для компьютера выглядело как «тут этой задачи ещё нет», и она возвращалась. Сделал слияние по каждой записи отдельно и список удалённого, который помнит, что и когда убрали</p></div>
+      <div class="card rv"><span class="mono">03 · Виджеты</span><b>Не успевали обновиться</b><p>Приложение уходило с экрана раньше, чем записывался файл, и виджет показывал старое. Виджеты теперь сами следят за файлом и перерисовываются, как только он меняется</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="grid-lines"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <span class="label">Сроки</span>
+    <h2 class="h2 rv">Три месяца</h2>
+    <ol class="time">
+      <li class="rv"><span class="when">29 июля</span><div><b>Старт</b><span>Простой трекер задач на Windows</span></div></li>
+      <li class="rv"><span class="when">3 августа · 0.2</span><div><b>Первая версия</b><span>Категории, виджет на рабочем столе, быстрая запись по сочетанию клавиш</span></div></li>
+      <li class="rv"><span class="when">28 сентября · 0.3</span><div><b>Android и синхронизация</b><span>Приложение на телефон, календарь, фильмы, обмен данными между устройствами</span></div></li>
+      <li class="rv"><span class="when">15 октября · 0.4</span><div><b>Новый облик</b><span>Цветные папки разделов, прозрачные виджеты, новое нижнее меню</span></div></li>
+      <li class="rv"><span class="when">27 октября · 0.5</span><div><b>ИИ и питание</b><span>Голос, фото еды, правки через ИИ. Семь обновлений за два дня, с 0.5.0 до 0.5.6</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<footer class="end">
+  <div class="grid-lines"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="wrap">
+    <h2 class="h2">Нужно своё приложение</h2>
+    <p>Соберу под вашу задачу, для компьютера, телефона или сразу для обоих</p>
+    <div class="btns">
+      <a class="btn" href="https://t.me/D1maVolgin">Написать в Telegram</a>
+      <a class="btn btn--ghost" href="https://github.com/volgin07rus-ai/nook/releases/latest">Скачать Nook</a>
+    </div>
+    <div class="next"><a href="/#work">Все работы</a><a href="/cases/zayavki/">Следующий кейс · CRM для автостекла</a></div>
+  </div>
+</footer>
+
+<script src="/cases/case.js"></script>
+</body>
+</html>

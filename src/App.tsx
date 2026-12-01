@@ -47,7 +47,22 @@ export default function App() {
     gsap.ticker.add(raf)
     gsap.ticker.lagSmoothing(0)
 
+    // Пришли по ссылке с якорем, например «Все работы» со страницы кейса.
+    // Браузер прыгает к блоку раньше, чем встали привязки прокрутки и шрифт,
+    // и промахивается. Доводим сами, когда вёрстка устоялась
+    const hash = location.hash.slice(1)
+    let jump = 0
+    if (hash) {
+      jump = window.setTimeout(() => {
+        const el = document.getElementById(hash)
+        if (!el) return
+        ScrollTrigger.refresh()
+        lenis.scrollTo(el, { immediate: true, force: true })
+      }, 700)
+    }
+
     return () => {
+      window.clearTimeout(jump)
       gsap.ticker.remove(raf)
       setLenis(null)
       lenis.destroy()

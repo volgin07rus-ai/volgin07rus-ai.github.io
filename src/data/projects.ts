@@ -25,8 +25,11 @@ const SITE = 'https://volgin.site'
  * сбить чередование, и в ряду остаётся дыра.
  */
 const ALL: Project[] = [
-  { slug: 'nook', title: 'Nook', tag: 'app', year: '2026', href: 'https://github.com/volgin07rus-ai/nook/releases/latest', wide: true },
+  // У этих трёх своя страница кейса: что сделано, как и за сколько
+  { slug: 'nook', title: 'Nook', tag: 'app', year: '2026', href: `${SITE}/cases/nook/`, wide: true },
+  { slug: 'zayavki', title: 'CRM Заявки', tag: 'app', year: '2026', href: `${SITE}/cases/zayavki/` },
   { slug: 'partner-group', title: 'Партнёр Групп', tag: 'site', year: '2026', href: 'https://prgr.pro' },
+  { slug: 'agro', title: 'Агроплощадка', tag: 'site', year: '2026', href: `${SITE}/cases/agro/`, wide: true },
   { slug: 'domik-cafe', title: 'Домик', tag: 'site', year: '2026', href: 'https://domicafe.ru/' },
   { slug: 'shtorme', title: 'Шторме', tag: 'site', year: '2026', href: 'https://shtorme.ru/', wide: true },
   { slug: 'yat', title: 'Ять', tag: 'site', year: '2026', href: `${SITE}/yat/`, wide: true },

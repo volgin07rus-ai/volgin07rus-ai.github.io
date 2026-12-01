@@ -70,8 +70,8 @@ export default function Work() {
             <a
               key={p.slug}
               href={p.href}
-              target="_blank"
-              rel="noreferrer"
+              // Страница кейса своя, открывается в той же вкладке. Сайты работ в новой
+              {...(p.href.includes('/cases/') ? {} : { target: '_blank', rel: 'noreferrer' })}
               data-cursor={t.cursor.open}
               className={`work-card group relative block ${
                 втройке ? 'md:col-span-4' : p.wide ? 'md:col-span-7' : 'md:col-span-5'
